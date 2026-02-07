@@ -1,0 +1,194 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'EduSAHand-Medium';
+    src: url('font/EduSAHand-Medium.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Oswald-medium';
+    src: url('font/Oswald-Medium.ttf') format('truetype');
+}
+
+
+
+
+
+body {
+    font-size: 15pt;
+    background-color: white;
+    height: 100vh;
+    top: 0;
+}
+
+.logo {
+    display: flex;
+    flex:1;
+    align-items: center;
+    
+}
+
+.logo span {
+    font-size: 32px;
+    color: red;
+    font-weight: 800;
+    letter-spacing: 2px;
+    font-family: Oswald-medium;
+}
+
+.logo img {
+    height: 40px;
+    padding-right: 10px;
+}
+
+/*.sub-menu-trigger:hover #sunMenu {
+    display: block;
+}*/
+
+.nav {
+    display: flex;
+    height: 60px;
+    width: 100%;
+    background-color: #FFFFFF;
+    justify-content: space-between;
+    padding: 10px;
+    
+}
+
+.nav ul {
+    display: flex;
+    flex:5;
+    justify-content: flex-end;
+    padding-right:60px;
+    gap: 25px;
+    list-style: none;
+    align-items: center;
+    
+}
+
+.nav ul li {
+    text-decoration: none;
+}
+
+.nav ul li a {
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 18px;
+    left: 0;
+    letter-spacing: 2px;
+    font-family: EduSAHand-Medium;
+}
+
+.nav ul li a span {
+    color: black;
+    font-weight: 700;
+    padding: 5px;
+}
+
+.nav ul li a span:hover {
+    border: 2px solid black;
+    border-radius: 20px;
+    
+}
+
+#arrow {
+    border: none;
+    background: none;
+    display: flex;
+    position: relative;
+    cursor: pointer;
+    padding: 5px;
+    
+}
+
+svg {
+    display: flex;
+    fill: black;
+    margin-top: -4px;
+}
+
+#arrow span {
+    font-size: 18px;
+    color: black;
+    font-family: EduSAHand-Medium;
+    font-weight: 700;
+}
+
+#arrow:hover {
+    border: 2px solid black;
+    border-radius: 20px;
+}
+
+
+.rotate svg:last-child {
+    rotate: 180deg;
+    transition: 300ms ease
+}
+
+#subMenu {
+    position: absolute;
+    top: 58px;
+    width:20%;
+    white-space: nowrap;
+    background: #F2F2F2;
+    line-height: 30px;
+    opacity: 0;
+    left:50%;
+    transform: translateY(-10px);
+    pointer-events: none;
+    display: block;
+    transition: 250ms ease;
+}
+
+
+#subMenu.show {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+#subMenu li {
+    margin-top: 30px;
+    list-style: none;
+    background-color: red;
+    width: 100%;
+    
+    
+}
+
+#subMenu li a {
+    text-decoration: none;
+    display: block;
+    color: black;
+    font-weight: 800;
+    width: 100%;
+    padding: 10px;
+    letter-spacing: 2px;
+}
+
+.login{
+    border: 2px solid black;
+    padding: 10px 10px;
+    display: flex;
+    flex:1;
+    border-radius: 200px;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 27px;
+    font-weight: 900;
+    color: black;
+}
+
+/*
+    
+    .sub-menu-trigger:hover  #subMenu{
+      height: auto;
+        opacity: 1;
+      color: red;
+      pointer-events: auto;
+    }

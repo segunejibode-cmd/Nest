@@ -1,0 +1,129 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'EduSAHand-Medium';
+    src: url('font/EduSAHand-Medium.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Oswald-medium';
+    src: url('font/Oswald-Medium.ttf') format('truetype');
+}
+
+
+
+
+
+body {
+    display: flex;
+    align-items: center ;
+    justify-content: center;
+    color: black;
+    height:100vh;
+    background: linear-gradient(to right, #F9F9F9, #E3E3E3);
+}
+
+.container{
+    padding: 0 15px
+    
+
+}
+
+.form-con{
+    padding:30px;
+    background-color: white;
+    width:100%;
+    height: auto;
+    box-shadow: 0px 1px 10px #A1A1A1,
+    0px 2px 15px #20438B;
+    position: relative;
+    border-radius: 20px;
+    display:none;
+} 
+
+.form-con.active{
+    display:block;
+}
+
+
+h2{
+    font: 4em arial;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    color:#000000;
+    margin-bottom: 80px;
+}
+p{
+    font:20px arial;
+    font-weight: 600;
+    padding:10px 0;
+    margin-top: 40px;
+    border-radius: 20px;
+    color:#B0B0B0;
+    margin-bottom: 20px;
+}
+
+input, select{
+    padding:30px 20px;
+    width:100%;
+    background-color: white;
+    color:black;
+    font-size: 30px;
+    outline: none;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 1px 4px #787878;
+    
+}
+
+button {
+    height:50px;
+    width: 100%;
+    letter-spacing: 2px;
+    display:flex;
+    padding:60px 0;
+    border-radius: 6px;
+    align-items: center ;
+    font-size: 24px;
+    color:white;
+    transition: 0.5s ease-in-out;
+    cursor:pointer;
+    font-weight: 700;
+    justify-content: center;
+    background-color: #034379;
+    border: none;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+button:hover{
+    background-color: #FAFBFF;
+    border:2px solid #4067B8;
+    box-shadow: 0px 1px 10px #4067B8;
+    color: #4067B8;
+}
+
+p a{
+    text-decoration: none;
+    color: darkblue;
+    font-weight: 800;
+    font-size: 25px;
+    padding:8px;
+    transition: 0.5s ease-in-out;
+    border-radius: 20px;
+}
+p a:hover{
+    color: black;
+    text-decoration: underline;
+    font-size: 23px;
+}
+
+.p{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>login page</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+  <div class="container">
+    <div class="form-con active" id="login-form">
+      <h2>LOG<em>IN</em></h2>
+      <form action="" method="post">
+        <input required type="text" placeholder="Your Name">
+        <input required type="password" placeholder="Your security pin">
+        <button type="summit" name="login">LOGIN</button>
+        <p class="p">If you have not registered, please register by clicking this Link <a href="#" onclick="showForm('register-form')">Register</a></p>
+      </form>
+    </div>
+    
+    <div class="form-con" id="register-form">
+      <h2>REGISTRATION</h2>
+      <form action="" method="post">
+        <input required type="text" placeholder="Your Name">
+        <input required type="email" placeholder=" Your e-mail address" <input required type="password" placeholder="Your security pin">
+        <select>
+          <option disabled value="---select option---">---select option---</option>
+          <option value="Admin">Admin</option>
+          <option value="User">User</option>
+        </select>
+        <button type="summit" name="register">REGISTER</button>
+        <p class="p">If you have registered, please login by clicking this Link <a href="#" onclick="showForm('login-form')">login</a></p>
+        
+      </form>
+    </div>
+    
+  </div>
+  
+  <script src="main.js"></script>
+</body>
+
+</html>
